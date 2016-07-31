@@ -8,4 +8,7 @@
 
 | デフォルト | env.areastack true |
 | --------- | ------------------ |
-|![normal](wiki/images/lxc_ram-day.png)|![areastack](wiki/images/lxc_ram-day-stack.png)|
+| ![normal](wiki/images/lxc_ram-day.png) | ![areastack](/wiki/images/lxc_ram-day-stack.png) |
+
+![normal](wiki/images/lxc_ram-day.png)
+![areastack](/wiki/images/lxc_ram-day-stack.png)
